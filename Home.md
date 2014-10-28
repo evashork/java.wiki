@@ -45,20 +45,3 @@ JAVA_TEST:
 javaMethod();
 java_method();
 ```
-
-
-
-
-
-
-
-
-
-## [기초](#basic)
-
-### 제목
-* 아아아아앙 
-[예제](https://github.com/evashork/java/wiki/_new)
-```
-주석
-```
