@@ -1,7 +1,11 @@
 Welcome to the javascript wiki!
 
 # 개인 자바 연습장 입니다.
+
+
 * 공부용으로 만든 자바 wiki 입니다. ^^; 
+
+
 ## [기초](#basic)
 
 ### 식별자
