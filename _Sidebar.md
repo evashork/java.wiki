@@ -34,11 +34,4 @@
     - [패키지](https://github.com/evashork/java/wiki패키지#숫자형)
 * [컬렉션](https://github.com/evashork/java/wiki/컬렉션)
     - [패키지](https://github.com/evashork/java/wiki패키지#숫자형)
-## [기초](#basic)
 
-### 제목
-* 아아아아앙 
-[예제](https://github.com/evashork/java/wiki/_new)
-```
-주석
-```
