@@ -8,6 +8,26 @@ Welcome to the javascript wiki!
 
 ## [기초](#basic)
 
+```
+class HelloTest{
+	public static void main(String args[]){
+		System.out.println("hello");
+	}
+}
+```
+
+### 자바실행단계
+1.java 파일 만들기
+- 클래스 명과 파일 명은 동일해야한다.
+- 메인메소드
+
+2.java 컴파일 하기
+- javac HelloTest.java
+- HelloTest.class 가 생성된다.
+
+3.java 실행하기
+- java HelloTest (확장자를 뺌)
+
 ### 식별자
 > 식별자는 클래스명, 메서드명, 변수명과 같이 서로를 구별하는 이름을 의미한다.
 
