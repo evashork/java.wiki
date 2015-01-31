@@ -5,11 +5,12 @@ Welcome to the javascript wiki!
 
 * 공부용으로 만든 자바 wiki 입니다. ^^; 
 
-## JAVA API
-[JAVA API](http://docs.oracle.com/javase/8/docs/api/)
-
-
 ## [기초](#basic)
+
+### 관련링크모음
+ - [JAVA API](http://docs.oracle.com/javase/8/docs/api/)
+ - [이클립스](http://www.eclipse.org/downloads/)
+
 
 ```
 class HelloTest{
